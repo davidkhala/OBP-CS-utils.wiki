@@ -1,0 +1,1 @@
+https://blogs.oracle.com/blockchain/post/introducing-atomic-cross-channel-updates-in-oracle-blockchain
