@@ -1,0 +1,1 @@
+* Each peer have 0.4 ~ 1 OCPU
