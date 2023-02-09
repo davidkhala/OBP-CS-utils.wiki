@@ -4,7 +4,7 @@
    - An Example: *founder-wqm2fdsn3rnzsasnujhyvcrpk566ltwa*
 3. Go to tab `Application Roles`, find list item `REST_CLIENT`, expanding the menu of it.
 4. `Assign Users` | `Assign Groups` to grant access to those
-5. Chill! Now you can use OBP Restful API with new granted identity 
+5. Chill! Now you can use OBP Restful API with new granted identity
 
 ## User-enrollment association
 The above granted *Rest Client User*, have access to most of OBP Restful API, except for blockchain chaincode query/invoke API. To further enable this, we need to
@@ -12,3 +12,10 @@ The above granted *Rest Client User*, have access to most of OBP Restful API, ex
    - There is a default enrollment named `defaultuser`. Re-using it for listing/association is not allowed.
 2. Associate the *Rest Client User* with the customized enrollment
 3. [Verify the associated users of the customized enrollment](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/restoci/op-console-admin-api-v2-nodes-restproxies-restproxyid-enrollments-enrollmentid-users-get.html)
+
+
+## [Use OAuth 2.0 Access Token Based Authentication](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/restoci/UseOAuth.html)
+
+**Path 2.1 Create an IDCS Confidential Application**
+- In **Configure this application as a client now**, under **Authorization**, select grant types `Resource Owner` and `Client Credentials`
+
